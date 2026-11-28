@@ -83,10 +83,9 @@ export function build(W = 1920, H = 1080) {
   const y1970 = add(Wc('1970', BX, 700, 230, T.wipe1 + .2, { seed: 6, lspeed: 22 }), 'FL', 'post');
   const fac = add(Wc('Facultad de', BX, 860, 80, at('c4', 4.1), { seed: 7, lspeed: 80 }), 'FL', 'post');
   const ch = add(Wc('Ciencias Humanas', BX, 1015, 96, fac.end + .05, { seed: 8, lspeed: 55, color: 'orange' }), 'FL', 'post');
-  const dec = add(Wc('Decreto 1.589 · 2 de octubre', BX, 1130, 44, ch.end + .15, { seed: 9, lspeed: 130 }), 'FL', 'post');
   const UW = latinWidth('Ciencias Humanas', 96) / 2 + 10;
   const und = add([line([[BX - UW, 1050], [BX + UW, 1044]], { w: 8, color: 'orange' }, ch.end + .05, .35)], 'FL', 'post');
-  text('1970', '1970', 'FL', y1970); text('fac', 'Facultad de', 'FL', fac); text('ch', 'Ciencias Humanas', 'FL', ch); text('dec', 'Decreto 1.589 · 2 de octubre', 'FL', dec);
+  text('1970', '1970', 'FL', y1970); text('fac', 'Facultad de', 'FL', fac); text('ch', 'Ciencias Humanas', 'FL', ch);
   EV.push({ t: ch.end, type: 'pluck', n: 0 });
 
   // ───────── S2 · the front panel slides away: the back board, a time line
