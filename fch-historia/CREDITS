@@ -1,0 +1,38 @@
+Facultad de Ciencias Humanas · UNLPam — video en estilo Chalkboard (biblioteca Lemo-Opuscar)
+
+MATERIAL DEL USUARIO
+- Logo de la Facultad de Ciencias Humanas (UNLPam): provisto por el usuario (assets/logo_fch.png). Se usa con la
+  autorización de quien lo provee; los derechos son de la Facultad / UNLPam.
+
+IMÁGENES
+- Ninguna otra. El aula, la pizarra, el marco, la bandeja, el reloj y la tiza están dibujados por código
+  (js/stage.js, js/chalk.js, js/app.js). Sin fotos, sin imágenes generadas por IA, sin modelos 3D.
+
+TIPOGRAFÍAS (SIL Open Font License 1.1; textos de licencia en fonts/)
+- EMS Delight (la letra de tiza): fuente SVG de un solo trazo, derivada de Delius (Natalia Raices); conversión SVG de
+  Sheldon B. Michaels y Windell H. Oskay, gitlab.com/oskay/svg-fonts. fonts/OFL-EMS.txt
+- LXGW WenKai v1.530 (© LXGW, github.com/lxgw/LxgwWenKai): subtítulos, recortada por tools/subset.py.
+  fonts/OFL-LXGWWenKai.txt
+
+VOZ
+- ElevenLabs, modelo eleven_multilingual_v2, voz "Claudio" (rioplatense, voz de la biblioteca de ElevenLabs).
+  Generada con la cuenta del usuario; su uso se rige por los términos de ElevenLabs del plan del usuario.
+
+SONIDO
+- Grabaciones de tiza de Wikimedia Commons, cortadas en granos por tools/foley_lib.py (foley/lib):
+  - "Chalkboard-writing.ogg" de Tomproberts (Commons) — CC0 1.0.
+  - "WWS Chalk.ogg" de Work With Sounds / La Fonderie, provisto por Work With Sounds en cooperación con
+    Wikimedia Sverige (Commons) — CC BY 4.0 (creativecommons.org/licenses/by/4.0). Cortado, filtrado y superpuesto.
+- Música: guitarra criolla de nylon y contrabajo pizzicato por modelado físico (core/audio/pluck.py de Lemo-Opuscar);
+  composición original para este video (audio.py). Ambiente de aula, panel corredizo, borrador y timbre sintetizados.
+
+DATOS
+- Historia – Facultad de Ciencias Humanas: https://www.humanas.unlpam.edu.ar/carousel/historia
+- Historia – UNLPam: https://www.unlpam.edu.ar/unlpam/historia
+- Anuario FCH, "Debates y definiciones en el Primer Consejo Académico":
+  https://ojs.unlpam.edu.ar/index.php/anuario/article/download/7132/8429/
+- Infopico (2021): https://www.infopico.com/2021/06/18/unlpam-la-facultad-de-ciencias-humanas-transita-el-camino-hacia-su-cincuentenario/
+
+MOTOR
+- Motor de tiza, compositor y herramientas de render: biblioteca Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar),
+  ver su LICENSE.

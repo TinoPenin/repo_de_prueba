@@ -1,0 +1,10 @@
+out/
+stills/
+fonts/*.ttf
+fonts/*.svg
+fonts/*.woff2
+foley/raw/
+vo/narracion.wav
+mix.wav
+*.lock
+sheet_v*.jpg
