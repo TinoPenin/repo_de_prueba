@@ -28,6 +28,13 @@
       "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
+    "reverse-any-video": {
+      "commit": "e7dd4e6c11a1b2fbc02d2946840625f55c036794",
+      "computedHash": "7caabe833b4754547172f08c37654a237212b8fa91852f68c722c8c9aee4914b",
+      "skillPath": "skills/reverse-any-video/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
     "speech-to-text": {
       "commit": "19f67eb4da5a6f66466f2f57baf01909d137241f",
       "computedHash": "d29cb5c7e89ea89a33e32cc1653552342cabf092b60b84dc58a42d05cba5da2f",
